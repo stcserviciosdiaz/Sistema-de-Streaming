@@ -1,0 +1,223 @@
+.top-sub.navbar-expand-md.navbar-dark.bg-dark {
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.top-sub {
+  padding: 8px;
+  margin-bottom: 0;
+  justify-content: center;
+}
+.top-sub li {
+  padding: 2px 20px;
+  list-style: none;
+}
+.marketing {
+  background-image: url(https://geco.netlify.app/assets/img/bg/latest_match_bg.jpg);
+  background-position: center;
+  background-size: cover;
+}
+.footer-social-link li.fb-bg {
+  background-image: url(https://themeim.com/demo/gio/index/media/footer/2.png);
+}
+
+.footer-social-link li.in-bg {
+  background-image: url(https://themeim.com/demo/gio/index/media/footer/3.png);
+}
+
+.footer-social-link li.gp-bg {
+  background-image: url(https://themeim.com/demo/gio/index/media/footer/5.png);
+}
+
+.footer-social-link li i {
+  color: #fff;
+}
+
+.footer-social-link li {
+  display: inline-block;
+  height: 40px;
+  width: 40px;
+  margin-right: 10px;
+  text-align: center;
+  line-height: 44px;
+  transition: all .3s ease-in-out;
+}
+.whatsapp-button {
+  background-color: #25d366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.whatsapp-button:hover {
+  background-color: #1da851;
+}
+
+.whatsapp-icon {
+  margin-right: 5px;
+  vertical-align: middle;
+}
+.nav-bottom a{
+  padding: 3px 10px 3px 10px;
+}
+.nav-bottom a:hover{
+  background-color: #e84e18;
+  color: #fff !important;
+  padding: 3px 10px 3px 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Contenedor del botón */
+.whatsapp-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Estilo del botón flotante */
+.whatsapp-btn2 {
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  border-radius: 50%;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s ease-in-out;
+  text-decoration: none;
+}
+
+.whatsapp-btn2:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-btn2 img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Estilo del mensaje */
+.whatsapp-message {
+  margin-right: 10px;
+  padding: 10px 15px;
+  background-color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #000000;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(20px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Mostrar el mensaje cuando se pasa el cursor por el botón */
+.whatsapp-container:hover .whatsapp-message {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+
+.marketing {
+  text-align: center;
+}
+
+.button-group button {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.button-group .active {
+  background-color: #dc353e;
+  color: white;
+}
+
+ul.button-group.filters-button-group.ul_li_right li{
+  list-style: none;
+}
+
+button.btn.btn-outline-primary {
+  width: 100%;
+  border-radius: 0;
+}
+
+.card-product:hover {
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .12);
+  border: 1px solid #dc353e;
+  cursor: pointer;
+  transition: .2s;
+  -moz-transition: .2s;
+  -webkit-transition: .2s;
+  -o-transition: .2s;
+}
+
+.text-warning {
+  --fc-text-opacity: 1;
+  color: #ffc107 !important;
+}
+
+.pagination {
+  display: block;
+}
+
+.logo{
+  width: 15%;
+  margin: 0 auto;
+  justify-content: center;
+  display: flex;
+}
+.flex-grow {
+  flex-grow: 1;
+}
+
+.justify-center {
+  justify-content: center;
+}
+.items-center {
+  align-items: center;
+}
+.flex {
+  display: flex;
+}
+.w-full {
+  width: 100%;
+}
+.items-center {
+  align-items: center;
+}
+
+.flex-no-wrap {
+  flex-wrap: nowrap;
+}
+.border-b {
+  border-bottom-width: 1px;
+}
+
+.border-gray {
+  --border-opacity: 1;
+  border-color: #e3e8e8;
+  border-color: rgba(227, 232, 232, var(--border-opacity));
+}
+ol, ul {
+  list-style: none;
+}
+.h-8 {
+  height: 2rem;
+}
+.bg-black{
+  background-color: #1c1a1d;
+}
